@@ -10,3 +10,6 @@ build/
 *.synctex.gz
 *.toc
 main.pdf
+
+# arXiv source package
+*.tar.gz

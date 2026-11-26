@@ -33,11 +33,15 @@ defined by
 The group of the cotree is $V=V(T)$, and its size is $|V|$.
 \end{definition}
 
+\input{figures/hanner-groups}
+
 The convex hull of $V$ is the Hanner polytope of $T$: a leaf gives the segment
 $[-e_i,e_i]$, a $\linf$ node gives the Cartesian product $K_1\times K_2$ of the
 children's polytopes (they live in complementary coordinate subspaces), and a $\lone$ node
 gives $\operatorname{conv}(K_1\cup K_2)$. These are the two operations that define Hanner
 polytopes \citep{hanner1956intersections,hansen1981structure}.
+Figure~\ref{fig:groups}a shows the cotrees on three taps in which $x_1$ and $x_2$ share a
+node, with their polytopes and groups.
 
 \begin{proposition}[Structure of a group]
 \label{prop:structure}
@@ -75,7 +79,7 @@ $(x_1\linf x_2)\lone x_3$ also has $2\ell=6$ vertices.
 Hydra's group responds to a patch $x$ with the winning kernel
 $\operatorname{arg\,max}_j\langle x,w_j\rangle$ and its response. For a Hanner group, the
 response of the winner is the support function $h(x)=\max_{v\in V}\langle x,v\rangle$ of
-the polytope, and it follows the cotree.
+the polytope, and it follows the cotree (Figure~\ref{fig:groups}).
 
 \begin{proposition}[Winner recursion]
 \label{prop:recursion}
