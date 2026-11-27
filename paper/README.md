@@ -3,9 +3,11 @@
 Working title: *Hanner-Hydra: Multiplication-Free Competing Kernels from Hanner Polytopes
 for Time Series Classification*.
 
-Submitted to arXiv on 2026-11-26 (primary cs.AI, cross-lists cs.LG and stat.ML; no cs.LG
-endorsement came through in time). Next: submit to *Data Mining and Knowledge Discovery*
-(DMKD), the journal of Hydra, ROCKET, MultiRocket, QUANT and the bake-offs.
+Preprint on Zenodo since 2026-11-27, DOI 10.5281/zenodo.24597001 (CC BY 4.0). arXiv
+declined the submission of 2026-11-26 because the author's account only accepts papers that
+have already appeared in a journal; post it there once the journal version has a DOI. Next:
+submit to *Data Mining and Knowledge Discovery* (DMKD), the journal of Hydra, ROCKET,
+MultiRocket, QUANT and the bake-offs.
 
 ## Files
 

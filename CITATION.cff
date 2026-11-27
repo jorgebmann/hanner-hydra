@@ -25,3 +25,17 @@ keywords:
   - ternary kernels
   - multiplication-free
   - aeon
+preferred-citation:
+  type: article
+  title: "Hanner-Hydra: Multiplication-Free Competing Kernels from Hanner Polytopes for Time Series Classification"
+  authors:
+    - family-names: Bahlmann
+      given-names: Jörg
+      affiliation: "Independent Researcher, Lübeck, Germany"
+      orcid: "https://orcid.org/0009-0009-6497-6823"
+  doi: 10.5281/zenodo.24597001
+  publisher:
+    name: Zenodo
+  year: 2026
+  month: 11
+  notes: Preprint
