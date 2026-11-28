@@ -1,6 +1,6 @@
 """Build the DMKD submission package from main-dmkd.tex.
 
-Editorial Manager handles subfolders badly, so the package is flat: one .tex file with
+Springer's submission systems handle subfolders badly, so the package is flat: one .tex file with
 sections/, tables/ and figures/*.tex inlined, the figure PDFs next to it, the Springer
 class and style, references.bib and the .bbl built by Tectonic.
 

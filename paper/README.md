@@ -5,9 +5,12 @@ for Time Series Classification*.
 
 Preprint on Zenodo since 2026-11-27, DOI 10.5281/zenodo.24597001 (CC BY 4.0). arXiv
 declined the submission of 2026-11-26 because the author's account only accepts papers that
-have already appeared in a journal; post it there once the journal version has a DOI. Next:
-submit to *Data Mining and Knowledge Discovery* (DMKD), the journal of Hydra, ROCKET,
-MultiRocket, QUANT and the bake-offs.
+have already appeared in a journal; post it there once the journal version has a DOI.
+
+Submitted to *Data Mining and Knowledge Discovery* (DMKD), the journal of Hydra, ROCKET,
+MultiRocket, QUANT and the bake-offs, on 2026-11-28 through Springer's SNAPP system
+(submission ID 9f1b2f02-d41a-4c79-953b-e40c1bc0eca1, regular paper, version 1.0). Once it is
+published, add the journal DOI to the Zenodo preprint record, as DMKD requires.
 
 ## Files
 
@@ -57,7 +60,7 @@ is wider than the text (in `main.tex` it fits and is unchanged).
 
 DMKD upload: `cd paper && python make_dmkd_package.py` writes
 `hanner-hydra-dmkd-submission.zip` (one flat `.tex` with everything inlined, the `.bbl`,
-class, style, `.bib` and figure PDFs; Editorial Manager handles subfolders badly) and
+class, style, `.bib` and figure PDFs; submission systems handle subfolders badly) and
 `hanner-hydra-dmkd.pdf` for checking. Rebuild it after every change to the paper.
 
 ## Before the arXiv submission
