@@ -17,3 +17,10 @@ main.pdf
 # Local files: arXiv endorsement email, Zenodo upload copy of the PDF
 endorsement-email.txt
 hanner-hydra-preprint-*.pdf
+dmkd-cover-letter.txt
+
+# DMKD submission package and review PDF (built from main-dmkd.tex)
+*.zip
+hanner-hydra-dmkd.pdf
+main-dmkd.pdf
+submission_guidelines_springer.txt

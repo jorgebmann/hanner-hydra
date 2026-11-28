@@ -81,3 +81,12 @@ were resumed with identical seeds and code, and the interrupted resamples were r
 timing passes completed on every dataset. The first run of one pass took place while the
 machine was in use, which breaks the idle condition, so it was repeated as the protocol
 requires; the endpoint is the same with either run ($11.23\times$).
+
+\paragraph{Use of AI tools.} The author used Claude Code (Anthropic), an assistant based on
+a large language model, to write and revise code, including the reference implementation,
+the Numba kernels and the experiment and analysis scripts, and to draft and revise the text
+of this paper. The method, the study design, the pre-registered protocol and the
+interpretation of the results are the author's. Tests in the code release check that the
+Numba kernels reproduce the NumPy reference bit for bit and that the aeon estimators are
+identical to it (Section~\ref{sec:reproducibility}). The author reviewed all code and text
+and takes full responsibility for them.

@@ -1,0 +1,116 @@
+% Hanner-Hydra paper, journal version for Data Mining and Knowledge Discovery (DMKD).
+%
+% Springer Nature LaTeX template (sn-jnl.cls and sn-basic.bst, December 2024 package),
+% Basic Springer Nature reference style, author-year. Shares sections/, tables/, figures/
+% and references.bib with main.tex (the arXiv/Zenodo version); only this preamble, the
+% title block and the declarations differ. Diacritics as TeX codes, as Springer asks.
+\documentclass[pdflatex,sn-basic]{sn-jnl}
+
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{tikz} % Figure 1 (figures/hanner-groups.tex)
+\usetikzlibrary{arrows.meta}
+\usepackage[section]{placeins} % keep floats inside their section
+\usepackage{etoolbox}
+% The text block is narrower than in main.tex: tables one size smaller (the section files
+% ask for \small) and with less column spacing.
+\AtBeginEnvironment{table}{\let\small\footnotesize\setlength{\tabcolsep}{4pt}}
+
+\theoremstyle{thmstyleone}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{thmstylethree}
+\newtheorem{definition}[theorem]{Definition}
+
+% Notation shared by all sections.
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\linf}{\oplus_\infty}
+\newcommand{\lone}{\oplus_1}
+\newcommand{\hh}{Hanner-Hydra}
+
+\raggedbottom
+
+\begin{document}
+
+\title[Hanner-Hydra]{Hanner-Hydra: Multiplication-Free Competing Kernels from Hanner
+  Polytopes for Time Series Classification}
+
+\author*[1]{\fnm{J\"org} \sur{Bahlmann}}\email{joerg@bahlmann.ai}
+
+\affil*[1]{\orgname{Independent Researcher}, \orgaddress{\city{L\"ubeck},
+  \country{Germany}}}
+
+\abstract{\unboldmath % the class sets \boldmath for the title block
+Hydra classifies time series by letting random convolutional kernels compete in
+groups and counting the winners. Finding the winner of a group of $k$ kernels of length
+$\ell$ costs $k\ell$ multiplications per time step. We replace each group by the vertex set
+of a Hanner polytope, a convex body built from segments by products and $\ell_1$ sums. Its
+vertices are ternary, and its support function follows the tree of its construction, so
+the winner of a group with up to $2^\ell$ vertices costs $\ell$ absolute values and
+$\ell-1$ additions or comparisons, with no multiplication. We evaluated \hh{} in a
+pre-registered study on 112 UCR and 26 UEA datasets with 30 resamples each, against Hydra
+and two theory-matched ternary controls, with a Bayesian non-inferiority rule (region of practical
+equivalence $\pm0.5$ accuracy points). \hh{} is practically equivalent to Hydra in accuracy ($-0.06$
+points, posterior probability 0.988 of being not worse). Its single-core transform is
+$11.2\times$ faster (95\% interval 10.2--12.0) and needs $23.8\times$ less memory. The
+result is equivalence, not improvement: on the UEA datasets alone, \emph{not worse} is not
+shown. \hh{} is equivalent to both controls, so the tree structure contributes speed,
+$3.8\times$ over a dense ternary evaluation of the same groups, but not accuracy. The code,
+the pre-registration and all per-case results are public.}
+
+\keywords{Time series classification, Random convolutional kernels, Hydra, Hanner
+  polytopes, Multiplication-free inference, Pre-registration}
+
+\maketitle
+
+\input{sections/introduction}
+\input{sections/background}
+\input{sections/method}
+\input{sections/protocol}
+\input{sections/results}
+\input{sections/related}
+\input{sections/discussion}
+\input{sections/reproducibility}
+
+\backmatter
+
+\section*{Statements and Declarations}
+
+\bmhead{Funding}
+This work received no specific funding.
+
+\bmhead{Competing interests}
+The author intends to offer commercial products and services based on the method described
+here. No patent has been filed or is planned; the reference implementation is open source
+(BSD-3-Clause) and the results are released under CC BY 4.0.
+
+\bmhead{Ethics approval and consent to participate}
+Not applicable.
+
+\bmhead{Consent for publication}
+Not applicable.
+
+\bmhead{Data availability}
+All datasets are public: the UCR archive \citep{dau2019ucr} and the UEA archive
+\citep{bagnall2018uea}. The per-resample results, per-case predictions, timing and memory
+measurements and secondary analyses are archived on Zenodo under CC BY 4.0
+\citep{bahlmann2026results}.
+
+\bmhead{Materials availability}
+Not applicable.
+
+\bmhead{Code availability}
+The code (BSD-3-Clause), including the pre-registration, is at
+\url{https://github.com/jorgebmann/hanner-hydra}; version 0.1.0, the version reported
+here, is archived on Zenodo \citep{bahlmann2026code}.
+
+\bmhead{Author contribution}
+J.B. is the sole author and conceived the method, designed and pre-registered the study,
+wrote the software, ran the experiments, analysed the results and wrote the manuscript,
+with the AI assistance described in Section~\ref{sec:protocol}.
+
+\bibliography{references}
+
+\end{document}

@@ -8,6 +8,8 @@
 \centering
 \definecolor{hhblue}{RGB}{0,114,178}
 \definecolor{hhwin}{RGB}{213,94,0}
+\newsavebox{\hhfigurebox}%
+\begin{lrbox}{\hhfigurebox}%
 \begin{tikzpicture}[
   font=\footnotesize,
   view/.style={x={(-0.259cm,-0.393cm)}, y={(0.966cm,-0.105cm)}, z={(0cm,0.914cm)}},
@@ -153,7 +155,15 @@
     \bottomrule
   \end{tabular}};
 \end{scope}
-\end{tikzpicture}
+\end{tikzpicture}%
+\end{lrbox}%
+% Scale down only if the text block is narrower than the drawing (journal layout); the
+% arXiv layout is unchanged.
+\ifdim\wd\hhfigurebox>\linewidth
+  \resizebox{\linewidth}{!}{\usebox{\hhfigurebox}}%
+\else
+  \usebox{\hhfigurebox}%
+\fi
 \caption{Hanner groups on $\ell=3$ taps. (a)~The four labellings of the cotree in which
 $x_1$ and $x_2$ share a node. Each column shows the cotree, its Hanner polytope (dashed
 edges and open dots are hidden), the group, which consists of the vertices of the polytope,
